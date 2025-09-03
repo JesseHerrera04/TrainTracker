@@ -7,6 +7,7 @@ import { Routes, Route, HashRouter, Link } from 'react-router-dom';
 import Home from './Home';
 import MapPage from './MapPage';
 import TrainPage from './TrainPage';
+import Clock from './Clock';
 import { SearchObject } from './Search';
 import { IoIosArrowDropleft } from "react-icons/io";
 import { IoIosArrowDropright } from "react-icons/io";
@@ -139,6 +140,7 @@ function App() {
                         <Link to="/home" className="nav-icon-link"><IoHomeOutline size={30} /></Link>
                         <Link to="/map" className="nav-icon-link"><FaMapLocationDot size={30} /></Link>
                         <Link to="/trains/all" className="nav-icon-link"><IoTrainOutline size={30} /></Link>
+                        <Link to="/clock" className="nav-icon-link"><Clock /></Link>
                     </div>
                 ) : (
                     <div className={`sidebar ${sidebarOpen ? 'open' : ''}`} id="mySidebar">
@@ -160,6 +162,8 @@ function App() {
                                 <Link to="/home" className="nav-link">Home</Link>
                                 <Link to="/map" className="nav-link">Map</Link>
                                 <Link to="/trains/all" className="nav-link">Trains</Link>
+                                <Link to="/clock" className="nav-link">Clock</Link>
+                                <Clock />
                             </div>
                         ) : (
                             <div className="nav-icons">
@@ -171,6 +175,9 @@ function App() {
                                 </Link>
                                 <Link to="/trains/all" className="nav-icon-link">
                                     <IoTrainOutline size={30} />
+                                </Link>
+                                <Link to="/clock" className="nav-icon-link">
+                                    <Clock />
                                 </Link>
                             </div>
                         )}
