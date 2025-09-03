@@ -52,7 +52,7 @@
 }
 
 .form select:focus {
-    border-color: #83bcf9;
+    border-color: #f98383;
 }
 
 .optional-criteria-label {
@@ -69,14 +69,14 @@
 }
 
 .form-button:hover {
-    border-color: #83bcf9;
-    background-color: #a7c8eb;
+    border-color: #f98383;
+    background-color: #eba7a7;
     cursor: pointer;
 }
 
 .form-button:active {
-    border-color: #5fa8f5;
-    background-color: #85b6eb;
+    border-color: #f55f5f;
+    background-color: #eb8585;
     cursor: pointer;
 }
 
